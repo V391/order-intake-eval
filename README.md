@@ -11,30 +11,21 @@ catalog and writes the order itself, and one where code shortlists the catalog a
 stock and SKU before anything is written. All data is synthetic; nothing here uses Distru's data or systems.
 
 ```mermaid
-flowchart LR
-    subgraph IN["30 synthetic orders, labelled"]
-        M["Buyer messages<br/>7 SMS, 7 email, 6 chat,<br/>5 sheet, 5 photo text"]
-        L["Expected outcome<br/>15 should become orders<br/>15 should ask the buyer"]
-    end
+flowchart TD
+    M["30 buyer messages: SMS, email, chat, sheet rows, photo text<br/>labelled: 15 should become orders, 15 should ask the buyer"]
 
-    subgraph A["Baseline"]
-        A1["Model sees all 22 SKUs<br/>and writes the order,<br/>prices included"]
-    end
+    M --> A1["Baseline: model sees all 22 products<br/>and writes the order, prices included"]
+    M --> B1["Grounded: code shortlists ~5 products per line"]
+    B1 --> B2["Model picks from the shortlist"]
+    B2 --> B3["Code checks: product exists,<br/>stock covers it, price from catalog"]
 
-    subgraph B["Grounded"]
-        B1["Code shortlists ~5 SKUs<br/>per order line"] --> B2["Model picks from<br/>the shortlist"] --> B3["Code checks: SKU exists,<br/>stock covers it,<br/>price from catalog"]
-    end
-
-    M --> A1
-    M --> B1
-    A1 --> S["Scorer<br/>exact lines and price,<br/>asked when it should,<br/>right reason"]
+    A1 --> S["Scorer: exact lines and price,<br/>asked when it should, right reason"]
     B3 --> S
-    L --> S
 
-    S --> F1["Both: 0 wrong orders written,<br/>30 of 30 actions right"]
-    S --> F2["Grounded: same accuracy<br/>with half the prompt<br/>(5.5 SKUs shown, not 22)"]
-    S --> F3["Grounded miss: shortlist empty for<br/>'rosin', so the model could not tell<br/>'not sold' from 'not shown'"]
-    S --> F4["Label fixed: 'CBD tincture'<br/>should be an ask, not the<br/>THC 1:1 tincture"]
+    S --> F1["Found: both wrote 0 wrong orders, 30 of 30 actions right"]
+    F1 --> F2["Found: grounded matched it with half the prompt"]
+    F2 --> F3["Found: empty shortlist for 'rosin' hid that it is not sold"]
+    F3 --> F4["Found: my 'CBD tincture' label was wrong; agents rightly asked"]
 ```
 
 ## What it found
