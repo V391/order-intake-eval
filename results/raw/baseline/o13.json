@@ -1,0 +1,10 @@
+{
+  "id": "o13",
+  "variant": "baseline",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.00033883000000000003,
+  "latency_s": 6.63,
+  "catalog_items_shown": 22,
+  "prompt_chars": 3112,
+  "text": "{\"action\": \"ask\", \"lines\": [], \"ask\": {\"reasons\": [\"ambiguous_product\"], \"question\": \"Which Watermelon Gummies do you want: the 10-pack (100mg, $9.00 each) or the 20-pack (200mg, $16.00 each)? I'll order 30 units of whichever you choose.\"}}"
+}

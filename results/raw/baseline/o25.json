@@ -1,0 +1,10 @@
+{
+  "id": "o25",
+  "variant": "baseline",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.00046163000000000004,
+  "latency_s": 7.74,
+  "catalog_items_shown": 22,
+  "prompt_chars": 3166,
+  "text": "{\"action\": \"create\", \"lines\": [{\"sku\": \"RWR-SD-35\", \"qty\": 24, \"unit_price\": 17.00}, {\"sku\": \"RWR-SD-CART1\", \"qty\": 12, \"unit_price\": 25.00}], \"ask\": {\"reasons\": [], \"question\": \"\"}}"
+}

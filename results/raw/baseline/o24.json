@@ -1,0 +1,10 @@
+{
+  "id": "o24",
+  "variant": "baseline",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.00039573,
+  "latency_s": 7.55,
+  "catalog_items_shown": 22,
+  "prompt_chars": 3106,
+  "text": "{\"action\": \"ask\", \"lines\": [], \"ask\": {\"reasons\": [\"out_of_stock\"], \"question\": \"Night Owl Extracts Live Resin Gorilla Glue 1g is currently out of stock, so we can't fill 15 units. Would you like a different product instead?\"}}"
+}

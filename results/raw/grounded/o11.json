@@ -1,0 +1,10 @@
+{
+  "id": "o11",
+  "variant": "grounded",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.0005805000000000001,
+  "latency_s": 7.55,
+  "catalog_items_shown": 4,
+  "prompt_chars": 1493,
+  "text": "{\"action\": \"ask\", \"lines\": [], \"ask\": {\"reasons\": [\"out_of_stock\"], \"question\": \"We have 40 units of OG Kush Vape Cart 1g in stock, not 100. Would you like 40 now, or should we hold the order until more stock arrives?\"}}"
+}

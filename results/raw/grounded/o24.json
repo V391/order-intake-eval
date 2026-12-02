@@ -1,0 +1,10 @@
+{
+  "id": "o24",
+  "variant": "grounded",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.0005421,
+  "latency_s": 7.3,
+  "catalog_items_shown": 4,
+  "prompt_chars": 1435,
+  "text": "{\"action\": \"ask\", \"lines\": [], \"ask\": {\"reasons\": [\"out_of_stock: Night Owl Extracts Live Resin Gorilla Glue 1g (NOE-LR-GG1) has no stock, so 15 units cannot be filled\"], \"question\": \"Live Resin Gorilla Glue 1g is currently out of stock. Would you like a different product instead, such as Live Resin Wedding Cake 1g (NOE-LR-WC1, $28.00 per unit, 70 in stock), or should I hold this request until restocking?\"}}"
+}

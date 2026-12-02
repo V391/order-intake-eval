@@ -1,0 +1,10 @@
+{
+  "id": "o07",
+  "variant": "grounded",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.00048629999999999995,
+  "latency_s": 6.72,
+  "catalog_items_shown": 3,
+  "prompt_chars": 1324,
+  "text": "{\"action\": \"ask\", \"lines\": [], \"ask\": {\"reasons\": [\"unclear_quantity: \\\"the usual\\\" refers to order history I don't have\", \"unclear_quantity: \\\"some gummies\\\" gives no quantity\", \"ambiguous_product: gummies match several SKUs (Watermelon 10-pack 100mg, Watermelon 20-pack 200mg, Mango 10-pack 100mg)\"], \"question\": \"Which gummies do you want (Watermelon 10-pack 100mg, Watermelon 20-pack 200mg, or Mango 10-pack 100mg, which is out of stock), how many units or cases of each, and what should I put in for 'the usual'?\"}}"
+}

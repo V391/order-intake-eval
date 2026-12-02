@@ -1,0 +1,10 @@
+{
+  "id": "o08",
+  "variant": "grounded",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.0006970000000000001,
+  "latency_s": 8.91,
+  "catalog_items_shown": 7,
+  "prompt_chars": 1767,
+  "text": "{\"action\": \"ask\", \"lines\": [], \"ask\": {\"reasons\": [\"unknown_product: Pineapple Express 3.5g is not in our catalog\"], \"question\": \"Hi Raj, we don't carry Pineapple Express 3.5g. Did you want a different 3.5g flower instead? Options are Blue Dream (Golden Coast Cultivators at $18.00, or Redwood Remedies at $16.00), Wedding Cake (Golden Coast Cultivators, $22.00), or Gorilla Glue #4 (Golden Coast Cultivators, $20.00, currently out of stock). The OG Kush 0.5g vape carts (RWR-OG-CART05, $15.00 each, 20 units) are in stock and I can add them once you confirm the flower.\"}}"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "o08",
+  "variant": "baseline",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.0005138300000000001,
+  "latency_s": 7.06,
+  "catalog_items_shown": 22,
+  "prompt_chars": 3167,
+  "text": "{\"action\": \"ask\", \"lines\": [], \"ask\": {\"reasons\": [\"unknown_product: Pineapple Express 3.5g is not in the catalog\"], \"question\": \"We don't carry Pineapple Express 3.5g. Should we proceed with the 20 OG Kush 0.5g vape carts (RWR-OG-CART05, $15.00 each), and do you want a different flower instead of Pineapple Express?\"}}"
+}

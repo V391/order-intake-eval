@@ -1,0 +1,10 @@
+{
+  "id": "o20",
+  "variant": "baseline",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.00028163,
+  "latency_s": 7.22,
+  "catalog_items_shown": 22,
+  "prompt_chars": 3102,
+  "text": "{\"action\": \"ask\", \"lines\": [], \"ask\": {\"reasons\": [\"unclear_quantity: 'same as last week' refers to an order history I do not have access to\"], \"question\": \"I don't have last week's order. Could you list the products, brands, sizes, and quantities you want (for example, '2 cases of GCC-BD-35')?\"}}"
+}

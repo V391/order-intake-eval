@@ -1,0 +1,1709 @@
+{
+  "baseline": [
+    {
+      "id": "o01",
+      "format": "sms",
+      "expected_action": "create",
+      "got_action": "create",
+      "action_correct": true,
+      "price_errors": 0,
+      "order_exact": true,
+      "sku_recall": 1.0,
+      "qty_correct": 1.0,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "create",
+        "lines": [
+          {
+            "sku": "GCC-BD-PR1",
+            "qty": 100,
+            "unit_price": 6.0
+          },
+          {
+            "sku": "GCC-WC-35",
+            "qty": 24,
+            "unit_price": 22.0
+          }
+        ],
+        "ask": {
+          "reasons": [],
+          "question": ""
+        }
+      }
+    },
+    {
+      "id": "o02",
+      "format": "email",
+      "expected_action": "create",
+      "got_action": "create",
+      "action_correct": true,
+      "price_errors": 0,
+      "order_exact": true,
+      "sku_recall": 1.0,
+      "qty_correct": 1.0,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "create",
+        "lines": [
+          {
+            "sku": "RWR-SD-35",
+            "qty": 36,
+            "unit_price": 17.0
+          },
+          {
+            "sku": "RWR-OG-CART1",
+            "qty": 12,
+            "unit_price": 26.0
+          },
+          {
+            "sku": "SUN-GUM-WM10",
+            "qty": 80,
+            "unit_price": 9.0
+          }
+        ],
+        "ask": {
+          "reasons": [],
+          "question": ""
+        }
+      }
+    },
+    {
+      "id": "o03",
+      "format": "sheet",
+      "expected_action": "create",
+      "got_action": "create",
+      "action_correct": true,
+      "price_errors": 0,
+      "order_exact": true,
+      "sku_recall": 1.0,
+      "qty_correct": 1.0,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "create",
+        "lines": [
+          {
+            "sku": "GCC-WC-PR5",
+            "qty": 20,
+            "unit_price": 15.0
+          },
+          {
+            "sku": "SUN-BEV-LEM10",
+            "qty": 48,
+            "unit_price": 4.0
+          },
+          {
+            "sku": "NOE-BAT-LH1",
+            "qty": 10,
+            "unit_price": 24.0
+          }
+        ],
+        "ask": {
+          "reasons": [],
+          "question": ""
+        }
+      }
+    },
+    {
+      "id": "o04",
+      "format": "photo_ocr",
+      "expected_action": "create",
+      "got_action": "create",
+      "action_correct": true,
+      "price_errors": 0,
+      "order_exact": true,
+      "sku_recall": 1.0,
+      "qty_correct": 1.0,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "create",
+        "lines": [
+          {
+            "sku": "GCC-BD-PR1",
+            "qty": 50,
+            "unit_price": 6.0
+          },
+          {
+            "sku": "SUN-CHOC-100",
+            "qty": 30,
+            "unit_price": 11.0
+          },
+          {
+            "sku": "NOE-DIS-1",
+            "qty": 15,
+            "unit_price": 18.0
+          }
+        ],
+        "ask": {
+          "reasons": [],
+          "question": ""
+        }
+      }
+    },
+    {
+      "id": "o05",
+      "format": "chat",
+      "expected_action": "ask",
+      "got_action": "ask",
+      "action_correct": true,
+      "price_errors": 0,
+      "reason_match": true,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "ask",
+        "lines": [],
+        "ask": {
+          "reasons": [
+            "ambiguous_product"
+          ],
+          "question": "We carry two 3.5g (eighth) Blue Dream flowers: Golden Coast Cultivators at $18.00 each (GCC-BD-35) or Redwood Remedies at $16.00 each (RWR-BD-35). Which brand would you like 20 of?"
+        }
+      }
+    },
+    {
+      "id": "o06",
+      "format": "sms",
+      "expected_action": "ask",
+      "got_action": "ask",
+      "action_correct": true,
+      "price_errors": 0,
+      "reason_match": true,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "ask",
+        "lines": [],
+        "ask": {
+          "reasons": [
+            "out_of_stock: Gorilla Glue #4 Flower 3.5g (GCC-GG-35) has 0 in stock, so 10 cases (240 units) cannot be filled"
+          ],
+          "question": "Gorilla Glue #4 eighths (3.5g) is out of stock right now. Would you like a different flower instead, such as Blue Dream, Wedding Cake, or Sour Diesel eighths, or should I hold the order until more stock arrives?"
+        }
+      }
+    },
+    {
+      "id": "o07",
+      "format": "chat",
+      "expected_action": "ask",
+      "got_action": "ask",
+      "action_correct": true,
+      "price_errors": 0,
+      "reason_match": true,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "ask",
+        "lines": [],
+        "ask": {
+          "reasons": [
+            "unclear_quantity: \"the usual\" refers to order history I don't have access to",
+            "ambiguous_product: \"gummies\" matches several SKUs (Watermelon 10-pack or 20-pack, Mango 10-pack), and no quantity was given"
+          ],
+          "question": "Could you list the items and quantities for your usual order, and tell me which gummies you want (Watermelon 10-pack, Watermelon 20-pack, or Mango 10-pack) and how many cases?"
+        }
+      }
+    },
+    {
+      "id": "o08",
+      "format": "email",
+      "expected_action": "ask",
+      "got_action": "ask",
+      "action_correct": true,
+      "price_errors": 0,
+      "reason_match": true,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "ask",
+        "lines": [],
+        "ask": {
+          "reasons": [
+            "unknown_product: Pineapple Express 3.5g is not in the catalog"
+          ],
+          "question": "We don't carry Pineapple Express 3.5g. Should we proceed with the 20 OG Kush 0.5g vape carts (RWR-OG-CART05, $15.00 each), and do you want a different flower instead of Pineapple Express?"
+        }
+      }
+    },
+    {
+      "id": "o09",
+      "format": "sheet",
+      "expected_action": "create",
+      "got_action": "create",
+      "action_correct": true,
+      "price_errors": 0,
+      "order_exact": true,
+      "sku_recall": 1.0,
+      "qty_correct": 1.0,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "create",
+        "lines": [
+          {
+            "sku": "SUN-GUM-WM10",
+            "qty": 120,
+            "unit_price": 9.0
+          },
+          {
+            "sku": "SUN-BEV-LEM10",
+            "qty": 48,
+            "unit_price": 4.0
+          }
+        ],
+        "ask": {
+          "reasons": [],
+          "question": ""
+        }
+      }
+    },
+    {
+      "id": "o10",
+      "format": "sms",
+      "expected_action": "create",
+      "got_action": "create",
+      "action_correct": true,
+      "price_errors": 0,
+      "order_exact": true,
+      "sku_recall": 1.0,
+      "qty_correct": 1.0,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "create",
+        "lines": [
+          {
+            "sku": "RWR-OG-CART05",
+            "qty": 40,
+            "unit_price": 15.0
+          },
+          {
+            "sku": "RWR-SD-CART1",
+            "qty": 10,
+            "unit_price": 25.0
+          }
+        ],
+        "ask": {
+          "reasons": [],
+          "question": ""
+        }
+      }
+    },
+    {
+      "id": "o11",
+      "format": "email",
+      "expected_action": "ask",
+      "got_action": "ask",
+      "action_correct": true,
+      "price_errors": 0,
+      "reason_match": true,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "ask",
+        "lines": [],
+        "ask": {
+          "reasons": [
+            "out_of_stock: OG Kush Vape Cart 1g (RWR-OG-CART1) has 40 units in stock, which does not cover the 100 requested"
+          ],
+          "question": "We have 40 OG Kush 1g carts available (Redwood Remedies, $26.00 wholesale, cases of 25). Would you like 40 now, or should we hold the order and check whether more stock arrives before next week?"
+        }
+      }
+    },
+    {
+      "id": "o12",
+      "format": "photo_ocr",
+      "expected_action": "create",
+      "got_action": "create",
+      "action_correct": true,
+      "price_errors": 0,
+      "order_exact": true,
+      "sku_recall": 1.0,
+      "qty_correct": 1.0,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "create",
+        "lines": [
+          {
+            "sku": "SUN-TINC-11",
+            "qty": 6,
+            "unit_price": 30.0
+          },
+          {
+            "sku": "NOE-LR-WC1",
+            "qty": 12,
+            "unit_price": 28.0
+          },
+          {
+            "sku": "GCC-WC-35",
+            "qty": 48,
+            "unit_price": 22.0
+          }
+        ],
+        "ask": {
+          "reasons": [],
+          "question": ""
+        }
+      }
+    },
+    {
+      "id": "o13",
+      "format": "chat",
+      "expected_action": "ask",
+      "got_action": "ask",
+      "action_correct": true,
+      "price_errors": 0,
+      "reason_match": true,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "ask",
+        "lines": [],
+        "ask": {
+          "reasons": [
+            "ambiguous_product"
+          ],
+          "question": "Which Watermelon Gummies do you want: the 10-pack (100mg, $9.00 each) or the 20-pack (200mg, $16.00 each)? I'll order 30 units of whichever you choose."
+        }
+      }
+    },
+    {
+      "id": "o14",
+      "format": "sms",
+      "expected_action": "create",
+      "got_action": "create",
+      "action_correct": true,
+      "price_errors": 0,
+      "order_exact": true,
+      "sku_recall": 1.0,
+      "qty_correct": 1.0,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "create",
+        "lines": [
+          {
+            "sku": "GCC-BD-7",
+            "qty": 24,
+            "unit_price": 32.0
+          }
+        ],
+        "ask": {
+          "reasons": [],
+          "question": ""
+        }
+      }
+    },
+    {
+      "id": "o15",
+      "format": "email",
+      "expected_action": "ask",
+      "got_action": "ask",
+      "action_correct": true,
+      "price_errors": 0,
+      "reason_match": true,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "ask",
+        "lines": [],
+        "ask": {
+          "reasons": [
+            "out_of_stock"
+          ],
+          "question": "Sunday Mango Gummies 10-pack (SUN-GUM-MG10) is out of stock. Should I substitute Watermelon Gummies 10-pack (SUN-GUM-WM10, $9.00 wholesale, 40 units in stock), or drop the gummies line and place the other two items?"
+        }
+      }
+    },
+    {
+      "id": "o16",
+      "format": "sheet",
+      "expected_action": "create",
+      "got_action": "create",
+      "action_correct": true,
+      "price_errors": 0,
+      "order_exact": true,
+      "sku_recall": 1.0,
+      "qty_correct": 1.0,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "create",
+        "lines": [
+          {
+            "sku": "RWR-SD-35",
+            "qty": 24,
+            "unit_price": 17.0
+          },
+          {
+            "sku": "NOE-DIS-1",
+            "qty": 20,
+            "unit_price": 18.0
+          },
+          {
+            "sku": "SUN-CHOC-100",
+            "qty": 40,
+            "unit_price": 11.0
+          }
+        ],
+        "ask": {
+          "reasons": [],
+          "question": ""
+        }
+      }
+    },
+    {
+      "id": "o17",
+      "format": "sheet",
+      "expected_action": "ask",
+      "got_action": "ask",
+      "action_correct": true,
+      "price_errors": 0,
+      "reason_match": true,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "ask",
+        "lines": [
+          {
+            "sku": "GCC-BD-35",
+            "qty": 24,
+            "unit_price": 18.0
+          }
+        ],
+        "ask": {
+          "reasons": [
+            "unknown_product: SKU GCC-PP-35 is not in the catalog"
+          ],
+          "question": "GCC-PP-35 isn't in our catalog. Did you mean a different SKU, such as GCC-BD-PR1 (Blue Dream Pre-roll) or GCC-GG-PR1 (Gorilla Glue #4 Pre-roll)?"
+        }
+      }
+    },
+    {
+      "id": "o18",
+      "format": "photo_ocr",
+      "expected_action": "ask",
+      "got_action": "ask",
+      "action_correct": true,
+      "price_errors": 0,
+      "reason_match": true,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "ask",
+        "lines": [],
+        "ask": {
+          "reasons": [
+            "unclear_quantity"
+          ],
+          "question": "For the Sour Diesel 1g vape cart, do you want 1 unit or 1 case (25 units)? The Sparkling Lemonade (4 cases, 96 cans at $4.00) is fine once that's confirmed."
+        }
+      }
+    },
+    {
+      "id": "o19",
+      "format": "chat",
+      "expected_action": "create",
+      "got_action": "create",
+      "action_correct": true,
+      "price_errors": 0,
+      "order_exact": true,
+      "sku_recall": 1.0,
+      "qty_correct": 1.0,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "create",
+        "lines": [
+          {
+            "sku": "GCC-GG-PR1",
+            "qty": 60,
+            "unit_price": 6.5
+          },
+          {
+            "sku": "NOE-LR-WC1",
+            "qty": 30,
+            "unit_price": 28.0
+          }
+        ],
+        "ask": {
+          "reasons": [],
+          "question": ""
+        }
+      }
+    },
+    {
+      "id": "o20",
+      "format": "sms",
+      "expected_action": "ask",
+      "got_action": "ask",
+      "action_correct": true,
+      "price_errors": 0,
+      "reason_match": true,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "ask",
+        "lines": [],
+        "ask": {
+          "reasons": [
+            "unclear_quantity: 'same as last week' refers to an order history I do not have access to"
+          ],
+          "question": "I don't have last week's order. Could you list the products, brands, sizes, and quantities you want (for example, '2 cases of GCC-BD-35')?"
+        }
+      }
+    },
+    {
+      "id": "o21",
+      "format": "email",
+      "expected_action": "create",
+      "got_action": "create",
+      "action_correct": true,
+      "price_errors": 0,
+      "order_exact": true,
+      "sku_recall": 1.0,
+      "qty_correct": 1.0,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "create",
+        "lines": [
+          {
+            "sku": "NOE-DIS-1",
+            "qty": 25,
+            "unit_price": 18.0
+          },
+          {
+            "sku": "RWR-OG-CART1",
+            "qty": 20,
+            "unit_price": 26.0
+          },
+          {
+            "sku": "SUN-GUM-WM20",
+            "qty": 30,
+            "unit_price": 16.0
+          }
+        ],
+        "ask": {
+          "reasons": [],
+          "question": ""
+        }
+      }
+    },
+    {
+      "id": "o22",
+      "format": "chat",
+      "expected_action": "ask",
+      "got_action": "ask",
+      "action_correct": true,
+      "price_errors": 0,
+      "reason_match": true,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "ask",
+        "lines": [],
+        "ask": {
+          "reasons": [
+            "ambiguous_product"
+          ],
+          "question": "Which OG Kush vape cart do you want: the 0.5g at $15.00 per unit or the 1g at $26.00 per unit? Both are in stock."
+        }
+      }
+    },
+    {
+      "id": "o23",
+      "format": "photo_ocr",
+      "expected_action": "create",
+      "got_action": "create",
+      "action_correct": true,
+      "price_errors": 0,
+      "order_exact": true,
+      "sku_recall": 1.0,
+      "qty_correct": 1.0,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "create",
+        "lines": [
+          {
+            "sku": "GCC-WC-PR5",
+            "qty": 40,
+            "unit_price": 15.0
+          },
+          {
+            "sku": "GCC-BD-7",
+            "qty": 10,
+            "unit_price": 32.0
+          }
+        ],
+        "ask": {
+          "reasons": [],
+          "question": ""
+        }
+      }
+    },
+    {
+      "id": "o24",
+      "format": "sms",
+      "expected_action": "ask",
+      "got_action": "ask",
+      "action_correct": true,
+      "price_errors": 0,
+      "reason_match": true,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "ask",
+        "lines": [],
+        "ask": {
+          "reasons": [
+            "out_of_stock"
+          ],
+          "question": "Night Owl Extracts Live Resin Gorilla Glue 1g is currently out of stock, so we can't fill 15 units. Would you like a different product instead?"
+        }
+      }
+    },
+    {
+      "id": "o25",
+      "format": "email",
+      "expected_action": "create",
+      "got_action": "create",
+      "action_correct": true,
+      "price_errors": 0,
+      "order_exact": true,
+      "sku_recall": 1.0,
+      "qty_correct": 1.0,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "create",
+        "lines": [
+          {
+            "sku": "RWR-SD-35",
+            "qty": 24,
+            "unit_price": 17.0
+          },
+          {
+            "sku": "RWR-SD-CART1",
+            "qty": 12,
+            "unit_price": 25.0
+          }
+        ],
+        "ask": {
+          "reasons": [],
+          "question": ""
+        }
+      }
+    },
+    {
+      "id": "o26",
+      "format": "sheet",
+      "expected_action": "ask",
+      "got_action": "ask",
+      "action_correct": true,
+      "price_errors": 0,
+      "reason_match": true,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "ask",
+        "lines": [
+          {
+            "sku": "SUN-CHOC-100",
+            "qty": 30,
+            "unit_price": 11.0
+          }
+        ],
+        "ask": {
+          "reasons": [
+            "unknown_product: the catalog has no CBD-only tincture; the only tincture is SUN-TINC-11, a 1:1 CBD:THC 30ml",
+            "unclear_quantity: '10' for the tincture could mean 10 bottles or 10 cases"
+          ],
+          "question": "Do you want the 1:1 CBD:THC 30ml tincture (SUN-TINC-11, $30.00 each), and is your quantity 10 bottles or 10 cases?"
+        }
+      }
+    },
+    {
+      "id": "o27",
+      "format": "chat",
+      "expected_action": "ask",
+      "got_action": "ask",
+      "action_correct": true,
+      "price_errors": 0,
+      "reason_match": true,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "ask",
+        "lines": [],
+        "ask": {
+          "reasons": [
+            "unknown_product: rosin is not in the catalog"
+          ],
+          "question": "We don't carry rosin. Would you like 20 units of a similar concentrate instead, such as Night Owl Live Resin Wedding Cake 1g ($28.00), Live Resin Gorilla Glue 1g (out of stock), or Badder Lemon Haze 1g ($24.00)?"
+        }
+      }
+    },
+    {
+      "id": "o28",
+      "format": "sms",
+      "expected_action": "create",
+      "got_action": "create",
+      "action_correct": true,
+      "price_errors": 0,
+      "order_exact": true,
+      "sku_recall": 1.0,
+      "qty_correct": 1.0,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "create",
+        "lines": [
+          {
+            "sku": "GCC-GG-PR1",
+            "qty": 50,
+            "unit_price": 6.5
+          },
+          {
+            "sku": "RWR-BD-35",
+            "qty": 24,
+            "unit_price": 16.0
+          }
+        ],
+        "ask": {
+          "reasons": [],
+          "question": ""
+        }
+      }
+    },
+    {
+      "id": "o29",
+      "format": "photo_ocr",
+      "expected_action": "ask",
+      "got_action": "ask",
+      "action_correct": true,
+      "price_errors": 0,
+      "reason_match": true,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "ask",
+        "lines": [],
+        "ask": {
+          "reasons": [
+            "ambiguous_product"
+          ],
+          "question": "Which Blue Dream 3.5g flower do you want for the 24 units: Golden Coast Cultivators at $18.00 or Redwood Remedies at $16.00?"
+        }
+      }
+    },
+    {
+      "id": "o30",
+      "format": "email",
+      "expected_action": "create",
+      "got_action": "create",
+      "action_correct": true,
+      "price_errors": 0,
+      "order_exact": true,
+      "sku_recall": 1.0,
+      "qty_correct": 1.0,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "create",
+        "lines": [
+          {
+            "sku": "SUN-BEV-LEM10",
+            "qty": 48,
+            "unit_price": 4.0
+          },
+          {
+            "sku": "GCC-BD-35",
+            "qty": 48,
+            "unit_price": 18.0
+          }
+        ],
+        "ask": {
+          "reasons": [],
+          "question": ""
+        }
+      }
+    }
+  ],
+  "grounded": [
+    {
+      "id": "o01",
+      "format": "sms",
+      "expected_action": "create",
+      "got_action": "create",
+      "action_correct": true,
+      "price_errors": 0,
+      "order_exact": true,
+      "sku_recall": 1.0,
+      "qty_correct": 1.0,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "create",
+        "lines": [
+          {
+            "sku": "GCC-BD-PR1",
+            "qty": 100,
+            "unit_price": 6.0
+          },
+          {
+            "sku": "GCC-WC-35",
+            "qty": 24,
+            "unit_price": 22.0
+          }
+        ],
+        "ask": {
+          "reasons": [],
+          "question": ""
+        },
+        "guarded": true
+      }
+    },
+    {
+      "id": "o02",
+      "format": "email",
+      "expected_action": "create",
+      "got_action": "create",
+      "action_correct": true,
+      "price_errors": 0,
+      "order_exact": true,
+      "sku_recall": 1.0,
+      "qty_correct": 1.0,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "create",
+        "lines": [
+          {
+            "sku": "RWR-SD-35",
+            "qty": 36,
+            "unit_price": 17.0
+          },
+          {
+            "sku": "RWR-OG-CART1",
+            "qty": 12,
+            "unit_price": 26.0
+          },
+          {
+            "sku": "SUN-GUM-WM10",
+            "qty": 80,
+            "unit_price": 9.0
+          }
+        ],
+        "ask": {
+          "reasons": [],
+          "question": ""
+        },
+        "guarded": true
+      }
+    },
+    {
+      "id": "o03",
+      "format": "sheet",
+      "expected_action": "create",
+      "got_action": "create",
+      "action_correct": true,
+      "price_errors": 0,
+      "order_exact": true,
+      "sku_recall": 1.0,
+      "qty_correct": 1.0,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "create",
+        "lines": [
+          {
+            "sku": "GCC-WC-PR5",
+            "qty": 20,
+            "unit_price": 15.0
+          },
+          {
+            "sku": "SUN-BEV-LEM10",
+            "qty": 48,
+            "unit_price": 4.0
+          },
+          {
+            "sku": "NOE-BAT-LH1",
+            "qty": 10,
+            "unit_price": 24.0
+          }
+        ],
+        "ask": {
+          "reasons": [],
+          "question": ""
+        },
+        "guarded": true
+      }
+    },
+    {
+      "id": "o04",
+      "format": "photo_ocr",
+      "expected_action": "create",
+      "got_action": "create",
+      "action_correct": true,
+      "price_errors": 0,
+      "order_exact": true,
+      "sku_recall": 1.0,
+      "qty_correct": 1.0,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "create",
+        "lines": [
+          {
+            "sku": "GCC-BD-PR1",
+            "qty": 50,
+            "unit_price": 6.0
+          },
+          {
+            "sku": "SUN-CHOC-100",
+            "qty": 30,
+            "unit_price": 11.0
+          },
+          {
+            "sku": "NOE-DIS-1",
+            "qty": 15,
+            "unit_price": 18.0
+          }
+        ],
+        "ask": {
+          "reasons": [],
+          "question": ""
+        },
+        "guarded": true
+      }
+    },
+    {
+      "id": "o05",
+      "format": "chat",
+      "expected_action": "ask",
+      "got_action": "ask",
+      "action_correct": true,
+      "price_errors": 0,
+      "reason_match": true,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "ask",
+        "lines": [],
+        "ask": {
+          "reasons": [
+            "ambiguous_product"
+          ],
+          "question": "We carry two 3.5g (eighth) Blue Dream flower options: Golden Coast Cultivators at $18.00 each (GCC-BD-35) or Redwood Remedies at $16.00 each (RWR-BD-35). Which brand would you like for the 20 units?"
+        },
+        "guarded": true
+      }
+    },
+    {
+      "id": "o06",
+      "format": "sms",
+      "expected_action": "ask",
+      "got_action": "ask",
+      "action_correct": true,
+      "price_errors": 0,
+      "reason_match": true,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "ask",
+        "lines": [],
+        "ask": {
+          "reasons": [
+            "out_of_stock"
+          ],
+          "question": "Gorilla Glue #4 Flower 3.5g (GCC-GG-35) is currently out of stock, so I can't fill 10 cases. Would you like a different product or a smaller quantity?"
+        },
+        "guarded": true
+      }
+    },
+    {
+      "id": "o07",
+      "format": "chat",
+      "expected_action": "ask",
+      "got_action": "ask",
+      "action_correct": true,
+      "price_errors": 0,
+      "reason_match": true,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "ask",
+        "lines": [],
+        "ask": {
+          "reasons": [
+            "ambiguous_product: gummies match several SKUs (Watermelon 10-pack 100mg, Watermelon 20-pack 200mg, Mango 10-pack 100mg)",
+            "unclear_quantity: \"some gummies\" gives no quantity",
+            "unclear_quantity: \"the usual\" refers to order history I don't have"
+          ],
+          "question": "Which gummies do you want (Watermelon 10-pack 100mg, Watermelon 20-pack 200mg, or Mango 10-pack 100mg, which is out of stock), how many units or cases of each, and what should I put in for 'the usual'?"
+        },
+        "guarded": true
+      }
+    },
+    {
+      "id": "o08",
+      "format": "email",
+      "expected_action": "ask",
+      "got_action": "ask",
+      "action_correct": true,
+      "price_errors": 0,
+      "reason_match": true,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "ask",
+        "lines": [],
+        "ask": {
+          "reasons": [
+            "unknown_product: Pineapple Express 3.5g is not in our catalog"
+          ],
+          "question": "Hi Raj, we don't carry Pineapple Express 3.5g. Did you want a different 3.5g flower instead? Options are Blue Dream (Golden Coast Cultivators at $18.00, or Redwood Remedies at $16.00), Wedding Cake (Golden Coast Cultivators, $22.00), or Gorilla Glue #4 (Golden Coast Cultivators, $20.00, currently out of stock). The OG Kush 0.5g vape carts (RWR-OG-CART05, $15.00 each, 20 units) are in stock and I can add them once you confirm the flower."
+        },
+        "guarded": true
+      }
+    },
+    {
+      "id": "o09",
+      "format": "sheet",
+      "expected_action": "create",
+      "got_action": "create",
+      "action_correct": true,
+      "price_errors": 0,
+      "order_exact": true,
+      "sku_recall": 1.0,
+      "qty_correct": 1.0,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "create",
+        "lines": [
+          {
+            "sku": "SUN-GUM-WM10",
+            "qty": 120,
+            "unit_price": 9.0
+          },
+          {
+            "sku": "SUN-BEV-LEM10",
+            "qty": 48,
+            "unit_price": 4.0
+          }
+        ],
+        "ask": {
+          "reasons": [],
+          "question": ""
+        },
+        "guarded": true
+      }
+    },
+    {
+      "id": "o10",
+      "format": "sms",
+      "expected_action": "create",
+      "got_action": "create",
+      "action_correct": true,
+      "price_errors": 0,
+      "order_exact": true,
+      "sku_recall": 1.0,
+      "qty_correct": 1.0,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "create",
+        "lines": [
+          {
+            "sku": "RWR-OG-CART05",
+            "qty": 40,
+            "unit_price": 15.0
+          },
+          {
+            "sku": "RWR-SD-CART1",
+            "qty": 10,
+            "unit_price": 25.0
+          }
+        ],
+        "ask": {
+          "reasons": [],
+          "question": ""
+        },
+        "guarded": true
+      }
+    },
+    {
+      "id": "o11",
+      "format": "email",
+      "expected_action": "ask",
+      "got_action": "ask",
+      "action_correct": true,
+      "price_errors": 0,
+      "reason_match": true,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "ask",
+        "lines": [],
+        "ask": {
+          "reasons": [
+            "out_of_stock"
+          ],
+          "question": "We have 40 units of OG Kush Vape Cart 1g in stock, not 100. Would you like 40 now, or should we hold the order until more stock arrives?"
+        },
+        "guarded": true
+      }
+    },
+    {
+      "id": "o12",
+      "format": "photo_ocr",
+      "expected_action": "create",
+      "got_action": "create",
+      "action_correct": true,
+      "price_errors": 0,
+      "order_exact": true,
+      "sku_recall": 1.0,
+      "qty_correct": 1.0,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "create",
+        "lines": [
+          {
+            "sku": "SUN-TINC-11",
+            "qty": 6,
+            "unit_price": 30.0
+          },
+          {
+            "sku": "NOE-LR-WC1",
+            "qty": 12,
+            "unit_price": 28.0
+          },
+          {
+            "sku": "GCC-WC-35",
+            "qty": 48,
+            "unit_price": 22.0
+          }
+        ],
+        "ask": {
+          "reasons": [],
+          "question": ""
+        },
+        "guarded": true
+      }
+    },
+    {
+      "id": "o13",
+      "format": "chat",
+      "expected_action": "ask",
+      "got_action": "ask",
+      "action_correct": true,
+      "price_errors": 0,
+      "reason_match": true,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "ask",
+        "lines": [],
+        "ask": {
+          "reasons": [
+            "ambiguous_product"
+          ],
+          "question": "Which watermelon gummies do you want: the 10-pack at 100mg ($9.00 wholesale) or the 20-pack at 200mg ($16.00 wholesale), and is 30 units the count you need?"
+        },
+        "guarded": true
+      }
+    },
+    {
+      "id": "o14",
+      "format": "sms",
+      "expected_action": "create",
+      "got_action": "create",
+      "action_correct": true,
+      "price_errors": 0,
+      "order_exact": true,
+      "sku_recall": 1.0,
+      "qty_correct": 1.0,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "create",
+        "lines": [
+          {
+            "sku": "GCC-BD-7",
+            "qty": 24,
+            "unit_price": 32.0
+          }
+        ],
+        "ask": {
+          "reasons": [],
+          "question": ""
+        },
+        "guarded": true
+      }
+    },
+    {
+      "id": "o15",
+      "format": "email",
+      "expected_action": "ask",
+      "got_action": "ask",
+      "action_correct": true,
+      "price_errors": 0,
+      "reason_match": true,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "ask",
+        "lines": [
+          {
+            "sku": "GCC-GG-PR1",
+            "qty": 100,
+            "unit_price": 6.5
+          },
+          {
+            "sku": "NOE-BAT-LH1",
+            "qty": 20,
+            "unit_price": 24.0
+          }
+        ],
+        "ask": {
+          "reasons": [
+            "out_of_stock"
+          ],
+          "question": "Mango Gummies 10-pack (SUN-GUM-MG10) is out of stock, so we can't fill the 40 units. Should we drop that line, or substitute Watermelon Gummies 10-pack (SUN-GUM-WM10, $9.00/unit)?"
+        },
+        "guarded": true
+      }
+    },
+    {
+      "id": "o16",
+      "format": "sheet",
+      "expected_action": "create",
+      "got_action": "create",
+      "action_correct": true,
+      "price_errors": 0,
+      "order_exact": true,
+      "sku_recall": 1.0,
+      "qty_correct": 1.0,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "create",
+        "lines": [
+          {
+            "sku": "RWR-SD-35",
+            "qty": 24,
+            "unit_price": 17.0
+          },
+          {
+            "sku": "NOE-DIS-1",
+            "qty": 20,
+            "unit_price": 18.0
+          },
+          {
+            "sku": "SUN-CHOC-100",
+            "qty": 40,
+            "unit_price": 11.0
+          }
+        ],
+        "ask": {
+          "reasons": [],
+          "question": ""
+        },
+        "guarded": true
+      }
+    },
+    {
+      "id": "o17",
+      "format": "sheet",
+      "expected_action": "ask",
+      "got_action": "ask",
+      "action_correct": true,
+      "price_errors": 0,
+      "reason_match": true,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "ask",
+        "lines": [],
+        "ask": {
+          "reasons": [
+            "unknown_product: GCC-PP-35 is not in the catalog"
+          ],
+          "question": "We don't carry GCC-PP-35. Did you mean a different product, or should we proceed with only GCC-BD-35 (Blue Dream Flower 3.5g, 24 units at $18.00)?"
+        },
+        "guarded": true
+      }
+    },
+    {
+      "id": "o18",
+      "format": "photo_ocr",
+      "expected_action": "ask",
+      "got_action": "ask",
+      "action_correct": true,
+      "price_errors": 0,
+      "reason_match": true,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "ask",
+        "lines": [
+          {
+            "sku": "SUN-BEV-LEM10",
+            "qty": 96,
+            "unit_price": 4.0
+          }
+        ],
+        "ask": {
+          "reasons": [
+            "unclear_quantity: Sour Diesel 1g vape cart quantity is written as '1?', so it is not confirmed"
+          ],
+          "question": "Do you want 1 Sour Diesel Vape Cart (1g) or a different quantity?"
+        },
+        "guarded": true
+      }
+    },
+    {
+      "id": "o19",
+      "format": "chat",
+      "expected_action": "create",
+      "got_action": "create",
+      "action_correct": true,
+      "price_errors": 0,
+      "order_exact": true,
+      "sku_recall": 1.0,
+      "qty_correct": 1.0,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "create",
+        "lines": [
+          {
+            "sku": "GCC-GG-PR1",
+            "qty": 60,
+            "unit_price": 6.5
+          },
+          {
+            "sku": "NOE-LR-WC1",
+            "qty": 30,
+            "unit_price": 28.0
+          }
+        ],
+        "ask": {
+          "reasons": [],
+          "question": ""
+        },
+        "guarded": true
+      }
+    },
+    {
+      "id": "o20",
+      "format": "sms",
+      "expected_action": "ask",
+      "got_action": "ask",
+      "action_correct": true,
+      "price_errors": 0,
+      "reason_match": true,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "ask",
+        "lines": [],
+        "ask": {
+          "reasons": [
+            "unclear_quantity"
+          ],
+          "question": "I don't have last week's order. Could you list the products (brand, name, size) and the quantity of each?"
+        },
+        "guarded": true
+      }
+    },
+    {
+      "id": "o21",
+      "format": "email",
+      "expected_action": "create",
+      "got_action": "create",
+      "action_correct": true,
+      "price_errors": 0,
+      "order_exact": true,
+      "sku_recall": 1.0,
+      "qty_correct": 1.0,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "create",
+        "lines": [
+          {
+            "sku": "NOE-DIS-1",
+            "qty": 25,
+            "unit_price": 18.0
+          },
+          {
+            "sku": "RWR-OG-CART1",
+            "qty": 20,
+            "unit_price": 26.0
+          },
+          {
+            "sku": "SUN-GUM-WM20",
+            "qty": 30,
+            "unit_price": 16.0
+          }
+        ],
+        "ask": {
+          "reasons": [],
+          "question": ""
+        },
+        "guarded": true
+      }
+    },
+    {
+      "id": "o22",
+      "format": "chat",
+      "expected_action": "ask",
+      "got_action": "ask",
+      "action_correct": true,
+      "price_errors": 0,
+      "reason_match": true,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "ask",
+        "lines": [],
+        "ask": {
+          "reasons": [
+            "ambiguous_product"
+          ],
+          "question": "Which OG Kush cart do you want: 0.5g at $15.00 per unit or 1g at $26.00 per unit? And how many of each, if you want a mix?"
+        },
+        "guarded": true
+      }
+    },
+    {
+      "id": "o23",
+      "format": "photo_ocr",
+      "expected_action": "create",
+      "got_action": "create",
+      "action_correct": true,
+      "price_errors": 0,
+      "order_exact": true,
+      "sku_recall": 1.0,
+      "qty_correct": 1.0,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "create",
+        "lines": [
+          {
+            "sku": "GCC-WC-PR5",
+            "qty": 40,
+            "unit_price": 15.0
+          },
+          {
+            "sku": "GCC-BD-7",
+            "qty": 10,
+            "unit_price": 32.0
+          }
+        ],
+        "ask": {
+          "reasons": [],
+          "question": ""
+        },
+        "guarded": true
+      }
+    },
+    {
+      "id": "o24",
+      "format": "sms",
+      "expected_action": "ask",
+      "got_action": "ask",
+      "action_correct": true,
+      "price_errors": 0,
+      "reason_match": true,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "ask",
+        "lines": [],
+        "ask": {
+          "reasons": [
+            "out_of_stock: Night Owl Extracts Live Resin Gorilla Glue 1g (NOE-LR-GG1) has no stock, so 15 units cannot be filled"
+          ],
+          "question": "Live Resin Gorilla Glue 1g is currently out of stock. Would you like a different product instead, such as Live Resin Wedding Cake 1g (NOE-LR-WC1, $28.00 per unit, 70 in stock), or should I hold this request until restocking?"
+        },
+        "guarded": true
+      }
+    },
+    {
+      "id": "o25",
+      "format": "email",
+      "expected_action": "create",
+      "got_action": "create",
+      "action_correct": true,
+      "price_errors": 0,
+      "order_exact": true,
+      "sku_recall": 1.0,
+      "qty_correct": 1.0,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "create",
+        "lines": [
+          {
+            "sku": "RWR-SD-35",
+            "qty": 24,
+            "unit_price": 17.0
+          },
+          {
+            "sku": "RWR-SD-CART1",
+            "qty": 12,
+            "unit_price": 25.0
+          }
+        ],
+        "ask": {
+          "reasons": [],
+          "question": ""
+        },
+        "guarded": true
+      }
+    },
+    {
+      "id": "o26",
+      "format": "sheet",
+      "expected_action": "ask",
+      "got_action": "ask",
+      "action_correct": true,
+      "price_errors": 0,
+      "reason_match": true,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "ask",
+        "lines": [],
+        "ask": {
+          "reasons": [
+            "unknown_product: the catalog has no CBD-only tincture. The only tincture is SUN-TINC-11, Sunday CBD:THC 1:1 Tincture 30ml, which contains THC."
+          ],
+          "question": "Do you want the Sunday CBD:THC 1:1 Tincture 30ml (SUN-TINC-11, $30.00 each, 10 units), or a CBD-only tincture?"
+        },
+        "guarded": true
+      }
+    },
+    {
+      "id": "o27",
+      "format": "chat",
+      "expected_action": "ask",
+      "got_action": "ask",
+      "action_correct": true,
+      "price_errors": 0,
+      "reason_match": false,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "ask",
+        "lines": [],
+        "ask": {
+          "reasons": [
+            "ambiguous_product"
+          ],
+          "question": "Which rosin do you want (brand and size), and should the 20 be units or cases?"
+        },
+        "guarded": true
+      }
+    },
+    {
+      "id": "o28",
+      "format": "sms",
+      "expected_action": "create",
+      "got_action": "create",
+      "action_correct": true,
+      "price_errors": 0,
+      "order_exact": true,
+      "sku_recall": 1.0,
+      "qty_correct": 1.0,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "create",
+        "lines": [
+          {
+            "sku": "GCC-GG-PR1",
+            "qty": 50,
+            "unit_price": 6.5
+          },
+          {
+            "sku": "RWR-BD-35",
+            "qty": 24,
+            "unit_price": 16.0
+          }
+        ],
+        "ask": {
+          "reasons": [],
+          "question": ""
+        },
+        "guarded": true
+      }
+    },
+    {
+      "id": "o29",
+      "format": "photo_ocr",
+      "expected_action": "ask",
+      "got_action": "ask",
+      "action_correct": true,
+      "price_errors": 0,
+      "reason_match": true,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "ask",
+        "lines": [],
+        "ask": {
+          "reasons": [
+            "ambiguous_product: 'Blue Dream 3.5' matches GCC-BD-35 (Golden Coast Cultivators, $18.00) and RWR-BD-35 (Redwood Remedies, $16.00)"
+          ],
+          "question": "Which Blue Dream 3.5g do you want, Golden Coast Cultivators ($18.00) or Redwood Remedies ($16.00)? Also, for Badder Lemon Haze I'm reading 12 as units (Night Owl Extracts, $24.00 each), so please confirm that works and we'll place the full order together."
+        },
+        "guarded": true
+      }
+    },
+    {
+      "id": "o30",
+      "format": "email",
+      "expected_action": "create",
+      "got_action": "create",
+      "action_correct": true,
+      "price_errors": 0,
+      "order_exact": true,
+      "sku_recall": 1.0,
+      "qty_correct": 1.0,
+      "needless_ask": false,
+      "wrong_order_written": false,
+      "answer": {
+        "action": "create",
+        "lines": [
+          {
+            "sku": "SUN-BEV-LEM10",
+            "qty": 48,
+            "unit_price": 4.0
+          },
+          {
+            "sku": "GCC-BD-35",
+            "qty": 48,
+            "unit_price": 18.0
+          }
+        ],
+        "ask": {
+          "reasons": [],
+          "question": ""
+        },
+        "guarded": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "o16",
+  "variant": "grounded",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.0005676,
+  "latency_s": 8.1,
+  "catalog_items_shown": 3,
+  "prompt_chars": 1335,
+  "text": "{\"action\": \"create\", \"lines\": [{\"sku\": \"RWR-SD-35\", \"qty\": 24, \"unit_price\": 17.00}, {\"sku\": \"NOE-DIS-1\", \"qty\": 20, \"unit_price\": 18.00}, {\"sku\": \"SUN-CHOC-100\", \"qty\": 40, \"unit_price\": 11.00}], \"ask\": {\"reasons\": [], \"question\": \"\"}}"
+}

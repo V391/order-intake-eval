@@ -1,0 +1,10 @@
+{
+  "id": "o07",
+  "variant": "baseline",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.00038683,
+  "latency_s": 6.43,
+  "catalog_items_shown": 22,
+  "prompt_chars": 3120,
+  "text": "{\"action\": \"ask\", \"lines\": [], \"ask\": {\"reasons\": [\"unclear_quantity: \\\"the usual\\\" refers to order history I don't have access to\", \"ambiguous_product: \\\"gummies\\\" matches several SKUs (Watermelon 10-pack or 20-pack, Mango 10-pack), and no quantity was given\"], \"question\": \"Could you list the items and quantities for your usual order, and tell me which gummies you want (Watermelon 10-pack, Watermelon 20-pack, or Mango 10-pack) and how many cases?\"}}"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "o13",
+  "variant": "grounded",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.00027999000000000003,
+  "latency_s": 6.17,
+  "catalog_items_shown": 3,
+  "prompt_chars": 1316,
+  "text": "{\"action\": \"ask\", \"lines\": [], \"ask\": {\"reasons\": [\"ambiguous_product\"], \"question\": \"Which watermelon gummies do you want: the 10-pack at 100mg ($9.00 wholesale) or the 20-pack at 200mg ($16.00 wholesale), and is 30 units the count you need?\"}}"
+}

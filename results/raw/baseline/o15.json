@@ -1,0 +1,10 @@
+{
+  "id": "o15",
+  "variant": "baseline",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.0006154299999999999,
+  "latency_s": 8.78,
+  "catalog_items_shown": 22,
+  "prompt_chars": 3210,
+  "text": "{\"action\": \"ask\", \"lines\": [], \"ask\": {\"reasons\": [\"out_of_stock\"], \"question\": \"Sunday Mango Gummies 10-pack (SUN-GUM-MG10) is out of stock. Should I substitute Watermelon Gummies 10-pack (SUN-GUM-WM10, $9.00 wholesale, 40 units in stock), or drop the gummies line and place the other two items?\"}}"
+}

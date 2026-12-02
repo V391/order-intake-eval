@@ -1,0 +1,10 @@
+{
+  "id": "o22",
+  "variant": "baseline",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.00037483000000000004,
+  "latency_s": 7.92,
+  "catalog_items_shown": 22,
+  "prompt_chars": 3096,
+  "text": "{\"action\": \"ask\", \"lines\": [], \"ask\": {\"reasons\": [\"ambiguous_product\"], \"question\": \"Which OG Kush vape cart do you want: the 0.5g at $15.00 per unit or the 1g at $26.00 per unit? Both are in stock.\"}}"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "o06",
+  "variant": "baseline",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.0007465,
+  "latency_s": 7.16,
+  "catalog_items_shown": 22,
+  "prompt_chars": 3121,
+  "text": "{\"action\": \"ask\", \"lines\": [], \"ask\": {\"reasons\": [\"out_of_stock: Gorilla Glue #4 Flower 3.5g (GCC-GG-35) has 0 in stock, so 10 cases (240 units) cannot be filled\"], \"question\": \"Gorilla Glue #4 eighths (3.5g) is out of stock right now. Would you like a different flower instead, such as Blue Dream, Wedding Cake, or Sour Diesel eighths, or should I hold the order until more stock arrives?\"}}"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "o12",
+  "variant": "grounded",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.0007102,
+  "latency_s": 8.32,
+  "catalog_items_shown": 9,
+  "prompt_chars": 1941,
+  "text": "{\"action\": \"create\", \"lines\": [{\"sku\": \"SUN-TINC-11\", \"qty\": 6, \"unit_price\": 30.0}, {\"sku\": \"NOE-LR-WC1\", \"qty\": 12, \"unit_price\": 28.0}, {\"sku\": \"GCC-WC-35\", \"qty\": 48, \"unit_price\": 22.0}], \"ask\": {\"reasons\": [], \"question\": \"\"}}"
+}

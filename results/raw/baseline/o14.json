@@ -1,0 +1,10 @@
+{
+  "id": "o14",
+  "variant": "baseline",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.00032403,
+  "latency_s": 6.94,
+  "catalog_items_shown": 22,
+  "prompt_chars": 3105,
+  "text": "{\"action\": \"create\", \"lines\": [{\"sku\": \"GCC-BD-7\", \"qty\": 24, \"unit_price\": 32.00}], \"ask\": {\"reasons\": [], \"question\": \"\"}}"
+}

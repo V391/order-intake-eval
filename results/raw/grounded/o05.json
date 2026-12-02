@@ -1,0 +1,10 @@
+{
+  "id": "o05",
+  "variant": "grounded",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.00028617,
+  "latency_s": 6.54,
+  "catalog_items_shown": 4,
+  "prompt_chars": 1429,
+  "text": "{\"action\": \"ask\", \"lines\": [], \"ask\": {\"reasons\": [\"ambiguous_product\"], \"question\": \"We carry two 3.5g (eighth) Blue Dream flower options: Golden Coast Cultivators at $18.00 each (GCC-BD-35) or Redwood Remedies at $16.00 each (RWR-BD-35). Which brand would you like for the 20 units?\"}}"
+}

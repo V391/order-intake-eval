@@ -1,0 +1,10 @@
+{
+  "id": "o11",
+  "variant": "baseline",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.00044533,
+  "latency_s": 7.48,
+  "catalog_items_shown": 22,
+  "prompt_chars": 3183,
+  "text": "{\"action\": \"ask\", \"lines\": [], \"ask\": {\"reasons\": [\"out_of_stock: OG Kush Vape Cart 1g (RWR-OG-CART1) has 40 units in stock, which does not cover the 100 requested\"], \"question\": \"We have 40 OG Kush 1g carts available (Redwood Remedies, $26.00 wholesale, cases of 25). Would you like 40 now, or should we hold the order and check whether more stock arrives before next week?\"}}"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "o21",
+  "variant": "baseline",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.00040143000000000004,
+  "latency_s": 7.6,
+  "catalog_items_shown": 22,
+  "prompt_chars": 3187,
+  "text": "{\"action\": \"create\", \"lines\": [{\"sku\": \"NOE-DIS-1\", \"qty\": 25, \"unit_price\": 18.00}, {\"sku\": \"RWR-OG-CART1\", \"qty\": 20, \"unit_price\": 26.00}, {\"sku\": \"SUN-GUM-WM20\", \"qty\": 30, \"unit_price\": 16.00}], \"ask\": {\"reasons\": [], \"question\": \"\"}}"
+}

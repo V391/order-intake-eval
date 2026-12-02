@@ -1,0 +1,10 @@
+{
+  "id": "o02",
+  "variant": "grounded",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.0006881000000000001,
+  "latency_s": 7.79,
+  "catalog_items_shown": 9,
+  "prompt_chars": 2068,
+  "text": "{\"action\": \"create\", \"lines\": [{\"sku\": \"RWR-SD-35\", \"qty\": 36, \"unit_price\": 17.00}, {\"sku\": \"RWR-OG-CART1\", \"qty\": 12, \"unit_price\": 26.00}, {\"sku\": \"SUN-GUM-WM10\", \"qty\": 80, \"unit_price\": 9.00}], \"ask\": {\"reasons\": [], \"question\": \"\"}}"
+}

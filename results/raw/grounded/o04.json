@@ -1,0 +1,10 @@
+{
+  "id": "o04",
+  "variant": "grounded",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.0006089000000000001,
+  "latency_s": 7.27,
+  "catalog_items_shown": 8,
+  "prompt_chars": 1882,
+  "text": "{\"action\": \"create\", \"lines\": [{\"sku\": \"GCC-BD-PR1\", \"qty\": 50, \"unit_price\": 6.00}, {\"sku\": \"SUN-CHOC-100\", \"qty\": 30, \"unit_price\": 11.00}, {\"sku\": \"NOE-DIS-1\", \"qty\": 15, \"unit_price\": 18.00}], \"ask\": {\"reasons\": [], \"question\": \"\"}}"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "o21",
+  "variant": "grounded",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.0006783000000000001,
+  "latency_s": 7.31,
+  "catalog_items_shown": 12,
+  "prompt_chars": 2216,
+  "text": "{\"action\": \"create\", \"lines\": [{\"sku\": \"NOE-DIS-1\", \"qty\": 25, \"unit_price\": 18.0}, {\"sku\": \"RWR-OG-CART1\", \"qty\": 20, \"unit_price\": 26.0}, {\"sku\": \"SUN-GUM-WM20\", \"qty\": 30, \"unit_price\": 16.0}], \"ask\": {\"reasons\": [], \"question\": \"\"}}"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "o23",
+  "variant": "baseline",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.00060623,
+  "latency_s": 10.7,
+  "catalog_items_shown": 22,
+  "prompt_chars": 3130,
+  "text": "{\"action\": \"create\", \"lines\": [{\"sku\": \"GCC-WC-PR5\", \"qty\": 40, \"unit_price\": 15.00}, {\"sku\": \"GCC-BD-7\", \"qty\": 10, \"unit_price\": 32.00}], \"ask\": {\"reasons\": [], \"question\": \"\"}}"
+}

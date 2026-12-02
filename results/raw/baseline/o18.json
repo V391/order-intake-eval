@@ -1,0 +1,10 @@
+{
+  "id": "o18",
+  "variant": "baseline",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.00056193,
+  "latency_s": 11.77,
+  "catalog_items_shown": 22,
+  "prompt_chars": 3134,
+  "text": "{\"action\": \"ask\", \"lines\": [], \"ask\": {\"reasons\": [\"unclear_quantity\"], \"question\": \"For the Sour Diesel 1g vape cart, do you want 1 unit or 1 case (25 units)? The Sparkling Lemonade (4 cases, 96 cans at $4.00) is fine once that's confirmed.\"}}"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "o26",
+  "variant": "grounded",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.0008927000000000001,
+  "latency_s": 9.98,
+  "catalog_items_shown": 4,
+  "prompt_chars": 1434,
+  "text": "{\"action\": \"ask\", \"lines\": [], \"ask\": {\"reasons\": [\"unknown_product: the catalog has no CBD-only tincture. The only tincture is SUN-TINC-11, Sunday CBD:THC 1:1 Tincture 30ml, which contains THC.\"], \"question\": \"Do you want the Sunday CBD:THC 1:1 Tincture 30ml (SUN-TINC-11, $30.00 each, 10 units), or a CBD-only tincture?\"}}"
+}

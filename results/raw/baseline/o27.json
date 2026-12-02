@@ -1,0 +1,10 @@
+{
+  "id": "o27",
+  "variant": "baseline",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.00033713000000000005,
+  "latency_s": 7.64,
+  "catalog_items_shown": 22,
+  "prompt_chars": 3115,
+  "text": "{\"action\": \"ask\", \"lines\": [], \"ask\": {\"reasons\": [\"unknown_product: rosin is not in the catalog\"], \"question\": \"We don't carry rosin. Would you like 20 units of a similar concentrate instead, such as Night Owl Live Resin Wedding Cake 1g ($28.00), Live Resin Gorilla Glue 1g (out of stock), or Badder Lemon Haze 1g ($24.00)?\"}}"
+}

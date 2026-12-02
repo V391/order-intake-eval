@@ -1,0 +1,10 @@
+{
+  "id": "o06",
+  "variant": "grounded",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.0005572,
+  "latency_s": 6.68,
+  "catalog_items_shown": 4,
+  "prompt_chars": 1452,
+  "text": "{\"action\": \"ask\", \"lines\": [], \"ask\": {\"reasons\": [\"out_of_stock\"], \"question\": \"Gorilla Glue #4 Flower 3.5g (GCC-GG-35) is currently out of stock, so I can't fill 10 cases. Would you like a different product or a smaller quantity?\"}}"
+}

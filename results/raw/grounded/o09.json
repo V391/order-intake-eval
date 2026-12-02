@@ -1,0 +1,10 @@
+{
+  "id": "o09",
+  "variant": "grounded",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.000477,
+  "latency_s": 6.78,
+  "catalog_items_shown": 4,
+  "prompt_chars": 1435,
+  "text": "{\"action\": \"create\", \"lines\": [{\"sku\": \"SUN-GUM-WM10\", \"qty\": 120, \"unit_price\": 9.00}, {\"sku\": \"SUN-BEV-LEM10\", \"qty\": 48, \"unit_price\": 4.00}], \"ask\": {\"reasons\": [], \"question\": \"\"}}"
+}

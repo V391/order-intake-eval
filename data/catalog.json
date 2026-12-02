@@ -1,0 +1,27 @@
+{
+  "note": "Synthetic mock catalog for a cannabis wholesale distributor. Brands, SKUs, prices and stock are invented for this eval. Prices are wholesale per unit in USD. case_pack is units per case.",
+  "items": [
+    {"sku": "GCC-BD-35",   "brand": "Golden Coast Cultivators", "name": "Blue Dream Flower",            "size": "3.5g",        "category": "flower",      "price": 18.0, "stock": 240, "case_pack": 24},
+    {"sku": "GCC-BD-7",    "brand": "Golden Coast Cultivators", "name": "Blue Dream Flower",            "size": "7g",          "category": "flower",      "price": 32.0, "stock": 80,  "case_pack": 12},
+    {"sku": "GCC-BD-PR1",  "brand": "Golden Coast Cultivators", "name": "Blue Dream Pre-roll",          "size": "1g",          "category": "pre-roll",    "price": 6.0,  "stock": 500, "case_pack": 50},
+    {"sku": "GCC-GG-35",   "brand": "Golden Coast Cultivators", "name": "Gorilla Glue #4 Flower",       "size": "3.5g",        "category": "flower",      "price": 20.0, "stock": 0,   "case_pack": 24},
+    {"sku": "GCC-GG-PR1",  "brand": "Golden Coast Cultivators", "name": "Gorilla Glue #4 Pre-roll",     "size": "1g",          "category": "pre-roll",    "price": 6.5,  "stock": 300, "case_pack": 50},
+    {"sku": "GCC-WC-35",   "brand": "Golden Coast Cultivators", "name": "Wedding Cake Flower",          "size": "3.5g",        "category": "flower",      "price": 22.0, "stock": 150, "case_pack": 24},
+    {"sku": "GCC-WC-PR5",  "brand": "Golden Coast Cultivators", "name": "Wedding Cake Pre-roll 5-pack", "size": "5 x 0.5g",    "category": "pre-roll",    "price": 15.0, "stock": 120, "case_pack": 20},
+    {"sku": "RWR-BD-35",   "brand": "Redwood Remedies",         "name": "Blue Dream Flower",            "size": "3.5g",        "category": "flower",      "price": 16.0, "stock": 90,  "case_pack": 24},
+    {"sku": "RWR-SD-35",   "brand": "Redwood Remedies",         "name": "Sour Diesel Flower",           "size": "3.5g",        "category": "flower",      "price": 17.0, "stock": 110, "case_pack": 24},
+    {"sku": "RWR-SD-CART1","brand": "Redwood Remedies",         "name": "Sour Diesel Vape Cart",        "size": "1g",          "category": "vape",        "price": 25.0, "stock": 60,  "case_pack": 25},
+    {"sku": "RWR-OG-CART05","brand": "Redwood Remedies",        "name": "OG Kush Vape Cart",            "size": "0.5g",        "category": "vape",        "price": 15.0, "stock": 200, "case_pack": 25},
+    {"sku": "RWR-OG-CART1","brand": "Redwood Remedies",         "name": "OG Kush Vape Cart",            "size": "1g",          "category": "vape",        "price": 26.0, "stock": 40,  "case_pack": 25},
+    {"sku": "NOE-LR-WC1",  "brand": "Night Owl Extracts",       "name": "Live Resin Wedding Cake",      "size": "1g",          "category": "concentrate", "price": 28.0, "stock": 70,  "case_pack": 10},
+    {"sku": "NOE-LR-GG1",  "brand": "Night Owl Extracts",       "name": "Live Resin Gorilla Glue",      "size": "1g",          "category": "concentrate", "price": 28.0, "stock": 0,   "case_pack": 10},
+    {"sku": "NOE-BAT-LH1", "brand": "Night Owl Extracts",       "name": "Badder Lemon Haze",            "size": "1g",          "category": "concentrate", "price": 24.0, "stock": 55,  "case_pack": 10},
+    {"sku": "NOE-DIS-1",   "brand": "Night Owl Extracts",       "name": "Distillate Syringe",           "size": "1g",          "category": "concentrate", "price": 18.0, "stock": 130, "case_pack": 10},
+    {"sku": "SUN-GUM-WM10","brand": "Sunday",                   "name": "Watermelon Gummies 10-pack",   "size": "100mg",       "category": "edible",      "price": 9.0,  "stock": 400, "case_pack": 40},
+    {"sku": "SUN-GUM-MG10","brand": "Sunday",                   "name": "Mango Gummies 10-pack",        "size": "100mg",       "category": "edible",      "price": 9.0,  "stock": 0,   "case_pack": 40},
+    {"sku": "SUN-GUM-WM20","brand": "Sunday",                   "name": "Watermelon Gummies 20-pack",   "size": "200mg",       "category": "edible",      "price": 16.0, "stock": 150, "case_pack": 20},
+    {"sku": "SUN-CHOC-100","brand": "Sunday",                   "name": "Dark Chocolate Bar",           "size": "100mg",       "category": "edible",      "price": 11.0, "stock": 220, "case_pack": 30},
+    {"sku": "SUN-BEV-LEM10","brand": "Sunday",                  "name": "Sparkling Lemonade Can",       "size": "10mg",        "category": "beverage",    "price": 4.0,  "stock": 600, "case_pack": 24},
+    {"sku": "SUN-TINC-11", "brand": "Sunday",                   "name": "CBD:THC 1:1 Tincture",         "size": "30ml",        "category": "tincture",    "price": 30.0, "stock": 45,  "case_pack": 12}
+  ]
+}

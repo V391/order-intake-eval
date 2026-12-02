@@ -1,0 +1,10 @@
+{
+  "id": "o27",
+  "variant": "grounded",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.0004089,
+  "latency_s": 6.71,
+  "catalog_items_shown": 0,
+  "prompt_chars": 1050,
+  "text": "{\"action\": \"ask\", \"lines\": [], \"ask\": {\"reasons\": [\"ambiguous_product\"], \"question\": \"Which rosin do you want (brand and size), and should the 20 be units or cases?\"}}"
+}

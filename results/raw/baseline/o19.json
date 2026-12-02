@@ -1,0 +1,10 @@
+{
+  "id": "o19",
+  "variant": "baseline",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.00047863,
+  "latency_s": 11.13,
+  "catalog_items_shown": 22,
+  "prompt_chars": 3160,
+  "text": "{\"action\": \"create\", \"lines\": [{\"sku\": \"GCC-GG-PR1\", \"qty\": 60, \"unit_price\": 6.5}, {\"sku\": \"NOE-LR-WC1\", \"qty\": 30, \"unit_price\": 28.0}], \"ask\": {\"reasons\": [], \"question\": \"\"}}"
+}

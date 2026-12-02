@@ -1,0 +1,10 @@
+{
+  "id": "o29",
+  "variant": "grounded",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.0007904,
+  "latency_s": 6.69,
+  "catalog_items_shown": 5,
+  "prompt_chars": 1539,
+  "text": "{\"action\": \"ask\", \"lines\": [], \"ask\": {\"reasons\": [\"ambiguous_product: 'Blue Dream 3.5' matches GCC-BD-35 (Golden Coast Cultivators, $18.00) and RWR-BD-35 (Redwood Remedies, $16.00)\"], \"question\": \"Which Blue Dream 3.5g do you want, Golden Coast Cultivators ($18.00) or Redwood Remedies ($16.00)? Also, for Badder Lemon Haze I'm reading 12 as units (Night Owl Extracts, $24.00 each), so please confirm that works and we'll place the full order together.\"}}"
+}

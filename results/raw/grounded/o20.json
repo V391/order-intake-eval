@@ -1,0 +1,10 @@
+{
+  "id": "o20",
+  "variant": "grounded",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.0004353,
+  "latency_s": 7.04,
+  "catalog_items_shown": 0,
+  "prompt_chars": 1037,
+  "text": "{\"action\": \"ask\", \"lines\": [], \"ask\": {\"reasons\": [\"unclear_quantity\"], \"question\": \"I don't have last week's order. Could you list the products (brand, name, size) and the quantity of each?\"}}"
+}

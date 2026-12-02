@@ -1,0 +1,10 @@
+{
+  "id": "o17",
+  "variant": "baseline",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.00042473,
+  "latency_s": 9.94,
+  "catalog_items_shown": 22,
+  "prompt_chars": 3118,
+  "text": "{\"action\": \"ask\", \"lines\": [{\"sku\": \"GCC-BD-35\", \"qty\": 24, \"unit_price\": 18.00}], \"ask\": {\"reasons\": [\"unknown_product: SKU GCC-PP-35 is not in the catalog\"], \"question\": \"GCC-PP-35 isn't in our catalog. Did you mean a different SKU, such as GCC-BD-PR1 (Blue Dream Pre-roll) or GCC-GG-PR1 (Gorilla Glue #4 Pre-roll)?\"}}"
+}

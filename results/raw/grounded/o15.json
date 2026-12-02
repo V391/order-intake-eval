@@ -1,0 +1,10 @@
+{
+  "id": "o15",
+  "variant": "grounded",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.0008173,
+  "latency_s": 8.75,
+  "catalog_items_shown": 8,
+  "prompt_chars": 1902,
+  "text": "{\"action\": \"ask\", \"lines\": [{\"sku\": \"GCC-GG-PR1\", \"qty\": 100, \"unit_price\": 6.5}, {\"sku\": \"NOE-BAT-LH1\", \"qty\": 20, \"unit_price\": 24.0}], \"ask\": {\"reasons\": [\"out_of_stock\"], \"question\": \"Mango Gummies 10-pack (SUN-GUM-MG10) is out of stock, so we can't fill the 40 units. Should we drop that line, or substitute Watermelon Gummies 10-pack (SUN-GUM-WM10, $9.00/unit)?\"}}"
+}

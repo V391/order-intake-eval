@@ -1,0 +1,10 @@
+{
+  "id": "o30",
+  "variant": "baseline",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.00044163000000000004,
+  "latency_s": 7.19,
+  "catalog_items_shown": 22,
+  "prompt_chars": 3172,
+  "text": "{\"action\": \"create\", \"lines\": [{\"sku\": \"SUN-BEV-LEM10\", \"qty\": 48, \"unit_price\": 4.00}, {\"sku\": \"GCC-BD-35\", \"qty\": 48, \"unit_price\": 18.00}], \"ask\": {\"reasons\": [], \"question\": \"\"}}"
+}

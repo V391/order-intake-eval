@@ -1,0 +1,10 @@
+{
+  "id": "o22",
+  "variant": "grounded",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.0003818,
+  "latency_s": 6.2,
+  "catalog_items_shown": 3,
+  "prompt_chars": 1308,
+  "text": "{\"action\": \"ask\", \"lines\": [], \"ask\": {\"reasons\": [\"ambiguous_product\"], \"question\": \"Which OG Kush cart do you want: 0.5g at $15.00 per unit or 1g at $26.00 per unit? And how many of each, if you want a mix?\"}}"
+}

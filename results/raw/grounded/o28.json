@@ -1,0 +1,10 @@
+{
+  "id": "o28",
+  "variant": "grounded",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.000594,
+  "latency_s": 7.23,
+  "catalog_items_shown": 8,
+  "prompt_chars": 1854,
+  "text": "{\"action\": \"create\", \"lines\": [{\"sku\": \"GCC-GG-PR1\", \"qty\": 50, \"unit_price\": 6.5}, {\"sku\": \"RWR-BD-35\", \"qty\": 24, \"unit_price\": 16.0}], \"ask\": {\"reasons\": [], \"question\": \"\"}}"
+}

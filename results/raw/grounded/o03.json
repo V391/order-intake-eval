@@ -1,0 +1,10 @@
+{
+  "id": "o03",
+  "variant": "grounded",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.0006984000000000001,
+  "latency_s": 7.89,
+  "catalog_items_shown": 12,
+  "prompt_chars": 2245,
+  "text": "{\"action\": \"create\", \"lines\": [{\"sku\": \"GCC-WC-PR5\", \"qty\": 20, \"unit_price\": 15.00}, {\"sku\": \"SUN-BEV-LEM10\", \"qty\": 48, \"unit_price\": 4.00}, {\"sku\": \"NOE-BAT-LH1\", \"qty\": 10, \"unit_price\": 24.00}], \"ask\": {\"reasons\": [], \"question\": \"\"}}"
+}

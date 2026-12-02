@@ -1,0 +1,10 @@
+{
+  "id": "o16",
+  "variant": "baseline",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.00043563,
+  "latency_s": 9.34,
+  "catalog_items_shown": 22,
+  "prompt_chars": 3134,
+  "text": "{\"action\": \"create\", \"lines\": [{\"sku\": \"RWR-SD-35\", \"qty\": 24, \"unit_price\": 17.0}, {\"sku\": \"NOE-DIS-1\", \"qty\": 20, \"unit_price\": 18.0}, {\"sku\": \"SUN-CHOC-100\", \"qty\": 40, \"unit_price\": 11.0}], \"ask\": {\"reasons\": [], \"question\": \"\"}}"
+}

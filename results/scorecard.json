@@ -1,0 +1,32 @@
+{
+  "baseline": {
+    "orders": 30,
+    "action_accuracy": 1.0,
+    "exact_orders_on_create_cases": "15/15",
+    "asked_when_it_should_ask": "15/15",
+    "ask_reason_matched": "15/15",
+    "wrong_orders_written": 0,
+    "needless_asks": 0,
+    "price_errors": 0,
+    "cost_usd_per_order": 0.00053,
+    "latency_s_per_order": 8.18,
+    "catalog_items_shown_per_order": 22.0,
+    "prompt_chars_per_order": 3149,
+    "model": "claude-haiku-5-5"
+  },
+  "grounded": {
+    "orders": 30,
+    "action_accuracy": 1.0,
+    "exact_orders_on_create_cases": "15/15",
+    "asked_when_it_should_ask": "15/15",
+    "ask_reason_matched": "14/15",
+    "wrong_orders_written": 0,
+    "needless_asks": 0,
+    "price_errors": 0,
+    "cost_usd_per_order": 0.00059,
+    "latency_s_per_order": 7.63,
+    "catalog_items_shown_per_order": 5.5,
+    "prompt_chars_per_order": 1601,
+    "model": "claude-haiku-5-5"
+  }
+}

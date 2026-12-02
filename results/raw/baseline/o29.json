@@ -1,0 +1,10 @@
+{
+  "id": "o29",
+  "variant": "baseline",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.00053293,
+  "latency_s": 7.91,
+  "catalog_items_shown": 22,
+  "prompt_chars": 3135,
+  "text": "{\"action\": \"ask\", \"lines\": [], \"ask\": {\"reasons\": [\"ambiguous_product\"], \"question\": \"Which Blue Dream 3.5g flower do you want for the 24 units: Golden Coast Cultivators at $18.00 or Redwood Remedies at $16.00?\"}}"
+}

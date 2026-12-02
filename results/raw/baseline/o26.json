@@ -1,0 +1,10 @@
+{
+  "id": "o26",
+  "variant": "baseline",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.00078643,
+  "latency_s": 10.34,
+  "catalog_items_shown": 22,
+  "prompt_chars": 3154,
+  "text": "{\"action\": \"ask\", \"lines\": [{\"sku\": \"SUN-CHOC-100\", \"qty\": 30, \"unit_price\": 11.00}], \"ask\": {\"reasons\": [\"unknown_product: the catalog has no CBD-only tincture; the only tincture is SUN-TINC-11, a 1:1 CBD:THC 30ml\", \"unclear_quantity: '10' for the tincture could mean 10 bottles or 10 cases\"], \"question\": \"Do you want the 1:1 CBD:THC 30ml tincture (SUN-TINC-11, $30.00 each), and is your quantity 10 bottles or 10 cases?\"}}"
+}

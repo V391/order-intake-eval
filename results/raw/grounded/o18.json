@@ -1,0 +1,10 @@
+{
+  "id": "o18",
+  "variant": "grounded",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.0006928,
+  "latency_s": 9.65,
+  "catalog_items_shown": 5,
+  "prompt_chars": 1529,
+  "text": "{\"action\": \"ask\", \"lines\": [{\"sku\": \"SUN-BEV-LEM10\", \"qty\": 96, \"unit_price\": 4.00}], \"ask\": {\"reasons\": [\"unclear_quantity: Sour Diesel 1g vape cart quantity is written as '1?', so it is not confirmed\"], \"question\": \"Do you want 1 Sour Diesel Vape Cart (1g) or a different quantity?\"}}"
+}

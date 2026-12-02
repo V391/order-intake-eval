@@ -1,0 +1,10 @@
+{
+  "id": "o17",
+  "variant": "grounded",
+  "model": "claude-haiku-5-5",
+  "cost_usd": 0.0005875,
+  "latency_s": 8.97,
+  "catalog_items_shown": 1,
+  "prompt_chars": 1150,
+  "text": "{\"action\": \"ask\", \"lines\": [], \"ask\": {\"reasons\": [\"unknown_product: GCC-PP-35 is not in the catalog\"], \"question\": \"We don't carry GCC-PP-35. Did you mean a different product, or should we proceed with only GCC-BD-35 (Blue Dream Flower 3.5g, 24 units at $18.00)?\"}}"
+}
